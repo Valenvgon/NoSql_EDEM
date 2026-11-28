@@ -1,0 +1,25 @@
+# Valores locales y ficheros generados durante el despliegue
+frontend/config.js
+
+# Terraform: el state puede contener nombres y metadatos de la infraestructura.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+tfplan
+crash.log
+crash.*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+backend/.venv/
+backend/vendor/
+venv/
+
+# Sistema operativo y editores
+.DS_Store
+.vscode/

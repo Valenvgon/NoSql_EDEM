@@ -1,0 +1,4 @@
+project_id = ""
+
+# Cambia a true para añadir un segundo clúster, con coste adicional.
+enable_replica = false

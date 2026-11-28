@@ -1,0 +1,4 @@
+# Copia este archivo como terraform.tfvars y edita sus valores.
+project_id  = ""
+bucket_name = "cv-vavego-test"
+location    = "EU"
