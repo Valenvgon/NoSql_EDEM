@@ -1,0 +1,12 @@
+Máster en Big Data y Cloud — Horario del lunes
+
+09:00-10:00 — Fundamentos de Big Data — Profesora: Laura Martínez
+10:00-11:00 — Fundamentos de Big Data — Profesora: Laura Martínez
+11:00-12:00 — Programación en Python — Profesor: Pablo García
+12:00-13:00 — Bases de datos SQL — Profesora: Elena Ruiz
+13:00-14:00 — Estadística para datos — Profesor: Javier Torres
+14:00-15:00 — Descanso para comer
+15:00-16:00 — Introducción a Cloud Computing — Profesora: Marta Sánchez
+16:00-17:00 — Arquitectura de computadores — Profesor: David López
+17:00-18:00 — Visualización de datos — Profesora: Clara Navarro
+18:00-19:00 — Gestión de proyectos de datos — Profesor: Andrés Gil

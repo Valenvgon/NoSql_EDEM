@@ -1,0 +1,20 @@
+PORTFOLIO FICTICIO — CLARA NAVARRO
+Profesora de Visualización de datos y Visualización y comunicación de resultados.
+
+Perfil profesional
+Clara es analista y diseñadora de información. Convierte resultados analíticos en gráficos y relatos comprensibles para personas con distintos conocimientos técnicos. Trabaja con SQL, Python, herramientas de visualización y técnicas de presentación de datos.
+
+Experiencia profesional ficticia
+De 2015 a 2018 trabajó en Mirador Estudios, agencia ficticia de investigación. Preparaba gráficos para informes y aprendió a comprobar que los ejes, escalas y etiquetas reflejaran correctamente los datos originales.
+
+Entre 2018 y 2022 fue analista de visualización en Naranja Datos, empresa ficticia de analítica. Diseñó cuadros de mando para equipos de operaciones y entrevistó a usuarios para entender qué decisiones debían tomar. Sustituyó informes extensos por vistas centradas en preguntas concretas.
+
+Desde 2022 dirige proyectos en Relato Visual, estudio ficticio de comunicación de datos. Colabora con científicos e ingenieros para convertir resultados en explicaciones accesibles y revisar cómo se presenta la incertidumbre.
+
+En el máster
+El lunes introduce la elección de gráficos, el uso de escalas y los errores habituales de representación. El viernes enseña a comunicar resultados de un proyecto de datos. Propone diseñar un gráfico, escribir su mensaje principal y explicar de dónde proceden las cifras.
+
+Proyecto y metodología
+En un proyecto ficticio sobre movilidad, Clara comparó los trayectos diarios de distintas estaciones. Elaboró una vista para detectar cambios por hora y una breve presentación para responsables de transporte. En sus clases pide verificar cifras antes de decorar el gráfico, mostrar las unidades y explicar las limitaciones. Los alumnos presentan el mismo resultado a una audiencia técnica y a otra de negocio.
+
+Formación ficticia en diseño y análisis de datos. Esta trayectoria y las organizaciones mencionadas son inventadas.

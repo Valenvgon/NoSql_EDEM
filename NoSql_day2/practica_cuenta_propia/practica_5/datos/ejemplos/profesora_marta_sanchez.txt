@@ -1,0 +1,20 @@
+PORTFOLIO FICTICIO — MARTA SÁNCHEZ
+Profesora de Introducción a Cloud Computing, Google Cloud Storage, Almacenamiento de datos en la nube, Terraform y Optimización de costes cloud.
+
+Perfil profesional
+Marta es arquitecta cloud y especialista en infraestructura como código. Ayuda a equipos de datos a crear entornos reproducibles, con permisos claros y costes observables. Sus herramientas habituales incluyen Terraform, almacenamiento de objetos, servicios de analítica en la nube y sistemas de monitorización.
+
+Experiencia profesional ficticia
+Entre 2014 y 2018 trabajó como administradora de sistemas en Vela Sistemas, empresa ficticia. Mantenía servidores y copias de seguridad y documentaba los procedimientos de recuperación. Esa experiencia le permitió comprender el coste operativo de los cambios manuales.
+
+De 2018 a 2022 fue ingeniera cloud en Cumbre Digital, consultora ficticia. Diseñó módulos de Terraform para crear redes, almacenamiento y cuentas de servicio. Definió convenciones de nombres y ayudó a los equipos a revisar los planes de infraestructura antes de aplicarlos.
+
+Desde 2022 es arquitecta en Horizonte Cloud, empresa ficticia donde trabaja con Laura Martínez. Marta se ocupa de identidad, permisos, almacenamiento y costes; Laura se centra en el procesamiento y la arquitectura de datos. Juntas diseñan plataformas que permitan rastrear un dato desde su origen hasta su consumo.
+
+En el máster
+El lunes presenta los fundamentos cloud. El martes explica Cloud Storage y el miércoles, almacenamiento en la nube. El jueves imparte dos horas consecutivas de Terraform por la mañana y optimización de costes al final del día. Sus prácticas incluyen crear un bucket privado, configurar un dataset y estudiar los outputs de Terraform.
+
+Proyecto y metodología
+En un proyecto ficticio de documentación, Marta automatizó la creación de recursos para un buscador de manuales. Pide al alumnado explicar qué crea cada módulo, qué identidad accede a cada recurso y cómo se pueden eliminar después los componentes sin afectar a otros proyectos.
+
+Formación ficticia en ingeniería informática y arquitectura cloud. Los nombres de empresas y la trayectoria son inventados.

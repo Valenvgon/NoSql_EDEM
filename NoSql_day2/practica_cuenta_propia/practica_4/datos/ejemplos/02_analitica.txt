@@ -1,0 +1,7 @@
+BigQuery es un servicio de análisis de datos que permite ejecutar consultas SQL sobre grandes cantidades de información. En un comercio electrónico, los analistas pueden estudiar los pedidos de distintas campañas y comparar los ingresos por categoría, fecha o región sin tener que instalar un servidor de bases de datos propio.
+
+Los datos se organizan en proyectos, datasets y tablas. Un dataset agrupa recursos relacionados y tiene una ubicación. Una tabla puede contener registros de ventas con columnas como fecha, categoría, cantidad e importe. La consulta puede agrupar por categoría y sumar los importes para identificar cuáles han vendido más.
+
+Una tabla puede particionarse, por ejemplo por fecha, para organizar los datos y reducir la cantidad leída en determinadas consultas. El clustering agrupa datos según columnas elegidas y puede ayudar a BigQuery a reducir los bloques que debe leer al filtrar. El beneficio depende de la consulta y de los datos.
+
+En este laboratorio, BigQuery también almacena arrays de números que representan embeddings. Una búsqueda vectorial compara el embedding de una pregunta con los de fragmentos almacenados. Los resultados incluyen una distancia y pueden acompañarse del texto original para que una persona compruebe la información recuperada.

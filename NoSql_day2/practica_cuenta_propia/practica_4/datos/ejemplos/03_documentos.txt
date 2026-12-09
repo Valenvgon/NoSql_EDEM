@@ -1,0 +1,7 @@
+Firestore es una base de datos documental. Organiza los datos en colecciones y documentos, y cada documento contiene campos. Por ejemplo, una tienda puede mantener una colección de productos donde cada documento guarda el nombre, precio, categoría y disponibilidad de un producto.
+
+Una aplicación de comercio electrónico puede consultar los productos de una categoría y mostrar una ficha para cada uno. Los documentos no necesitan tener exactamente los mismos campos: un libro puede tener un autor, mientras una camiseta puede tener una talla. La aplicación sigue siendo responsable de validar los datos que acepta.
+
+Las transacciones sirven para agrupar operaciones que deben aplicarse de forma coherente. Por ejemplo, al comprar una unidad se puede comprobar que queda inventario y actualizar la cantidad disponible. Si varias personas compran al mismo tiempo, el diseño debe evitar que se vendan más unidades de las existentes.
+
+Los índices ayudan a ejecutar determinadas consultas sobre los campos de los documentos. Algunas combinaciones de filtros y ordenaciones requieren índices compuestos. Antes de poner una aplicación en marcha conviene revisar qué consultas necesita, qué permisos tiene la cuenta que accede y cómo se gestionan los errores.

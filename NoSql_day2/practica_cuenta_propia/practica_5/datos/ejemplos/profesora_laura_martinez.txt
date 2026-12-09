@@ -1,0 +1,20 @@
+PORTFOLIO FICTICIO — LAURA MARTÍNEZ
+Profesora de Fundamentos de Big Data, Procesamiento distribuido con Apache Spark y Diseño de arquitecturas de datos.
+
+Perfil profesional
+Laura es arquitecta de datos especializada en sistemas distribuidos y en el diseño de plataformas analíticas. Le interesa explicar cómo una arquitectura pasa de un prototipo pequeño a un sistema capaz de procesar grandes volúmenes de datos de forma fiable. Trabaja habitualmente con Python, SQL, Apache Spark, almacenamiento de objetos y herramientas de orquestación.
+
+Experiencia profesional ficticia
+Entre 2015 y 2018 trabajó como ingeniera de datos en Faro Analítica, una empresa ficticia de análisis comercial. Allí diseñó cargas nocturnas de ventas, documentó los modelos de datos y colaboró con el equipo de cuadros de mando para identificar problemas de calidad.
+
+De 2018 a 2022 fue responsable técnica de procesamiento distribuido en Delta Datos, una consultora ficticia. Dirigió la migración de procesos que antes se ejecutaban en un único servidor a trabajos distribuidos con Spark. También creó guías de revisión para medir tiempos de ejecución y detectar particiones desequilibradas.
+
+Desde 2022 trabaja como arquitecta en Horizonte Cloud, organización ficticia dedicada a plataformas de datos. Diseña arquitecturas que combinan ingesta, almacenamiento, procesamiento y consumo analítico. En sus propuestas valora tanto el coste y la seguridad como la facilidad de mantenimiento.
+
+En el máster
+El lunes introduce los conceptos de volumen, velocidad, variedad y procesamiento distribuido. El martes dirige la práctica de Spark; el viernes acompaña al alumnado en el diseño de una arquitectura de datos. Propone dibujar primero el flujo completo y justificar después cada tecnología elegida.
+
+Proyectos y enfoque docente
+Uno de sus proyectos ficticios favoritos es una plataforma para estudiar el consumo energético de edificios: recibe lecturas de sensores, conserva los originales y publica agregados diarios. En clase propone comparar diseños alternativos y explicar sus compromisos. Evalúa la claridad del diagrama, la trazabilidad de los datos y la capacidad del equipo para explicar qué ocurre cuando falla una etapa.
+
+Formación ficticia: ingeniería informática y especialización en sistemas distribuidos. Idiomas de trabajo: español e inglés. Sus datos, empresas y trayectoria son inventados para esta práctica.

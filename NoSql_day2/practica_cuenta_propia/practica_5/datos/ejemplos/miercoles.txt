@@ -1,0 +1,12 @@
+Máster en Big Data y Cloud — Horario del miércoles
+
+09:00-10:00 — BigQuery y analítica SQL — Profesora: Elena Ruiz
+10:00-11:00 — BigQuery y analítica SQL — Profesora: Elena Ruiz
+11:00-12:00 — Ingesta de datos — Profesor: Sergio Vidal
+12:00-13:00 — Almacenamiento de datos en la nube — Profesora: Marta Sánchez
+13:00-14:00 — Seguridad en Google Cloud — Profesora: Isabel Ferrer
+14:00-15:00 — Descanso para comer
+15:00-16:00 — Aprendizaje automático — Profesor: Javier Torres
+16:00-17:00 — Preparación de datos para machine learning — Profesor: Pablo García
+17:00-18:00 — Gobierno del dato — Profesora: Ana Romero
+18:00-19:00 — Ética y privacidad de datos — Profesora: Isabel Ferrer

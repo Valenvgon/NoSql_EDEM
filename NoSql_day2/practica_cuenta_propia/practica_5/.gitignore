@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+infraestructura/.terraform/
+infraestructura/.terraform.lock.hcl
+infraestructura/terraform.tfvars
+infraestructura/*.tfstate*
+datos/documentos/*
+!datos/documentos/.gitkeep

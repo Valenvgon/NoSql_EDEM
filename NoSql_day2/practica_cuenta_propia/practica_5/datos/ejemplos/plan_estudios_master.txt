@@ -1,0 +1,201 @@
+PLAN DE ESTUDIOS FICTICIO — MÁSTER EN BIG DATA Y CLOUD
+
+1. PRESENTACIÓN DEL PROGRAMA
+
+Este documento describe un programa docente ficticio utilizado como corpus para una práctica de búsqueda documental y sistemas RAG. Los nombres de profesores, empresas, casos y actividades son inventados. No representa una oferta académica real ni certificaciones oficiales.
+
+El objetivo del máster es recorrer el ciclo de vida de un proyecto de datos: identificar una necesidad, obtener datos, almacenarlos, transformarlos, analizarlos y comunicar resultados. El programa combina fundamentos de Big Data, ingeniería de datos, servicios cloud, bases de datos, analítica, inteligencia artificial y prácticas de operación responsable.
+
+La semana de referencia tiene clases de lunes a viernes de 09:00 a 19:00, con un descanso para comer de 14:00 a 15:00. Los horarios concretos y las personas responsables de cada franja se encuentran en los archivos lunes.txt, martes.txt, miercoles.txt, jueves.txt y viernes.txt. El menú semanal se encuentra en menu_semanal.txt. Este plan desarrolla los contenidos y prácticas; no sustituye los horarios.
+
+Cada práctica propone una evidencia verificable: código, consulta, diagrama, informe o presentación. Los datos empleados serán ficticios. El docente podrá adaptar el alcance y la profundidad de cada ejercicio a la duración disponible, especialmente cuando una asignatura figure en una única franja de una hora.
+
+2. RESULTADOS GENERALES DE APRENDIZAJE
+
+Al terminar el programa, el alumnado podrá explicar el recorrido de los datos desde su origen hasta su uso; construir consultas SQL y programas sencillos en Python; comparar almacenamiento relacional, documental y de objetos; identificar los componentes de una arquitectura Big Data; desplegar recursos de ejemplo mediante infraestructura como código; analizar calidad, permisos y costes; y explicar cómo un sistema RAG recupera fragmentos antes de generar una respuesta.
+
+El alumnado deberá distinguir entre una demostración académica y un sistema de producción. Una práctica de aula puede simplificar autenticación, escalabilidad, monitorización o evaluación. En cada entrega se indicarán esas decisiones y sus limitaciones.
+
+3. ASIGNATURAS DEL LUNES
+
+3.1. FUNDAMENTOS DE BIG DATA — LAURA MARTÍNEZ
+Descripción: introducción a los problemas que aparecen al trabajar con datos de gran volumen, procedentes de muchas fuentes o generados continuamente. Se estudian volumen, velocidad y variedad; procesamiento por lotes y en tiempo real; y separación entre almacenamiento y cómputo. También se revisan particiones, paralelismo y transferencia de datos entre etapas.
+Práctica: mapa de una plataforma de movilidad. Cada equipo recibe un caso ficticio con datos de sensores y dibuja fuentes, ingesta, almacenamiento, procesamiento y consumo. Debe señalar qué etapas pueden fallar, qué se conserva como dato original y cómo se volvería a procesar un lote. Entrega: diagrama y justificación de una página.
+
+3.2. PROGRAMACIÓN EN PYTHON — PABLO GARCÍA
+Descripción: variables, tipos básicos, listas, diccionarios, funciones, lectura de archivos y tratamiento elemental de errores. Se explica cómo organizar un script y por qué las funciones pequeñas facilitan su revisión.
+Práctica: lector de pedidos. El alumnado lee un archivo de pedidos ficticios, convierte cantidades a números y calcula el importe total por producto. Debe informar de las filas que no puede procesar y comprobar el resultado con una entrada pequeña. Entrega: script y ejemplo de ejecución.
+
+3.3. BASES DE DATOS SQL — ELENA RUIZ
+Descripción: tablas, filas, claves y relaciones. Se practican SELECT, WHERE, ORDER BY, GROUP BY y JOIN, prestando atención a los valores nulos y a la diferencia entre filtrar antes y después de agregar.
+Práctica: análisis de una tienda ficticia. Con tablas de clientes, pedidos y líneas de pedido se obtienen ventas por mes y producto. El alumnado compara un JOIN correcto con uno que duplica resultados y explica cómo comprobar la granularidad. Entrega: consultas comentadas y resultados esperados.
+
+3.4. ESTADÍSTICA PARA DATOS — JAVIER TORRES
+Descripción: análisis descriptivo mediante media, mediana, percentiles y dispersión. Se interpretan distribuciones y valores extremos, y se introduce la diferencia entre asociación y causalidad.
+Práctica: tiempos de entrega. Con una muestra ficticia de pedidos, cada estudiante calcula media y mediana, identifica valores extremos y explica cuándo una medida representa mejor el conjunto. Entrega: tabla de medidas y un breve comentario de las limitaciones de la muestra.
+
+3.5. INTRODUCCIÓN A CLOUD COMPUTING — MARTA SÁNCHEZ
+Descripción: conceptos de servicios cloud, regiones, recursos gestionados y responsabilidad compartida. Se distinguen almacenamiento, cómputo y servicios de datos, y se explica por qué región, permisos y costes son decisiones de diseño.
+Práctica: inventario de recursos. El alumnado propone un entorno ficticio con un bucket y un dataset, indica su ubicación y describe quién necesita acceder a cada uno. Entrega: esquema de recursos y tabla sencilla de responsabilidades.
+
+3.6. ARQUITECTURA DE COMPUTADORES — DAVID LÓPEZ
+Descripción: relación entre procesador, memoria, disco y red en una carga de datos. Se estudian cuellos de botella y se comparan operaciones limitadas por CPU, memoria o entrada y salida.
+Práctica: diagnóstico de un proceso lento. A partir de registros ficticios de uso de recursos, los equipos identifican posibles cuellos de botella y proponen una comprobación para cada hipótesis. Entrega: diagnóstico y plan de medición; no se presupone que añadir CPU resuelva todos los problemas.
+
+3.7. VISUALIZACIÓN DE DATOS — CLARA NAVARRO
+Descripción: elección de gráficos de barras, líneas y dispersión según la pregunta. Se revisan títulos, unidades, escalas, leyendas y formas de evitar interpretaciones engañosas.
+Práctica: dos vistas de ventas. Con una tabla ficticia de ventas mensuales, cada alumno construye un gráfico temporal y otro por categoría, escribe el mensaje principal e identifica una limitación. Entrega: gráficos y explicación breve.
+
+3.8. GESTIÓN DE PROYECTOS DE DATOS — ANDRÉS GIL
+Descripción: definición de problema, alcance, interesados, entregables, dependencias y criterios de aceptación. Se explican iteraciones y decisiones de prioridad a partir de evidencia.
+Práctica: ficha de proyecto. El equipo convierte una petición de análisis de inventario en un objetivo concreto, enumera fuentes, riesgos y tareas, y define una demostración mínima. Entrega: ficha con alcance, responsables y criterios de aceptación.
+
+4. ASIGNATURAS DEL MARTES
+
+4.1. PROCESAMIENTO DISTRIBUIDO CON APACHE SPARK — LAURA MARTÍNEZ
+Descripción: motivación del procesamiento distribuido, particiones, transformaciones, acciones y operaciones sobre DataFrames. Se observa cómo una operación de agrupación puede implicar intercambio de datos entre particiones.
+Práctica: agregación de eventos de sensores. Los estudiantes leen registros ficticios, filtran mediciones no válidas y calculan promedios por sensor y día. Comparan el plan de un proceso sencillo con otro que agrupa los datos y describen dónde podría crecer el coste. Entrega: código y explicación del resultado.
+
+4.2. PYTHON PARA ANÁLISIS DE DATOS — PABLO GARCÍA
+Descripción: carga de datos tabulares en Python, selección de columnas, filtros, agrupaciones y exploración de valores ausentes. Se introduce el uso de pandas y la necesidad de reproducir los pasos de preparación.
+Práctica: exploración de pedidos. El alumnado carga un CSV ficticio, comprueba tipos, cuenta valores ausentes y calcula importes por categoría. Debe conservar una copia de los datos originales y describir las transformaciones aplicadas. Entrega: cuaderno o script reproducible.
+
+4.3. MODELADO DE DATOS — ELENA RUIZ
+Descripción: elección de entidades, relaciones y granularidad. Se comparan un modelo relacional y un modelo dimensional con hechos y dimensiones para consultas analíticas.
+Práctica: modelo de ventas. Partiendo de pedidos, clientes y productos ficticios, los equipos definen claves y crean un diagrama. Después proponen una tabla de hechos y dimensiones e indican qué representa exactamente una fila. Entrega: diagrama y tres preguntas que el modelo debe responder.
+
+4.4. REDES PARA ENTORNOS CLOUD — DAVID LÓPEZ
+Descripción: direcciones, resolución de nombres, tráfico de red y distinción entre acceso público y privado. Se explica cómo comprobar la conectividad entre una aplicación y un servicio.
+Práctica: recorrido de una petición. Los equipos dibujan cómo una aplicación ficticia alcanza una API y enumeran comprobaciones ante un fallo de resolución de nombres, permisos o conectividad. Entrega: diagrama y una secuencia razonada de diagnóstico.
+
+4.5. GOOGLE CLOUD STORAGE — MARTA SÁNCHEZ
+Descripción: buckets, objetos, nombres, ubicaciones, metadatos, versiones y permisos. Se distingue almacenar un objeto de consultar sus datos en un sistema analítico.
+Práctica: repositorio de documentos. El alumnado configura, con la supervisión del profesor, un bucket de práctica, sube documentos ficticios y comprueba su URI y metadatos. Debe explicar quién puede leerlos y cómo identificar el objeto procesado. Entrega: inventario sin incluir credenciales.
+
+4.6. BASES DE DATOS NOSQL — ELENA RUIZ
+Descripción: comparación entre modelos clave-valor, documentales y relacionales. Se estudian estructura flexible, patrones de consulta y desnormalización, sin asumir que una tecnología es mejor para todos los casos.
+Práctica: catálogo documental. Cada equipo diseña documentos JSON ficticios para productos con atributos diferentes y plantea dos consultas habituales. Compara el diseño con una alternativa relacional e identifica una ventaja y una limitación de cada opción.
+
+4.7. INGENIERÍA DE DATOS — SERGIO VIDAL
+Descripción: diseño de pipelines de datos, etapas de ingesta, validación, transformación y publicación. Se explican idempotencia, trazabilidad y tratamiento de errores.
+Práctica: pipeline de pedidos. Los alumnos dibujan y describen un proceso que recibe pedidos ficticios, valida su estructura y publica registros aceptados. Deben decidir qué ocurre con registros inválidos y qué pasa si se procesa dos veces el mismo archivo. Entrega: diagrama y reglas del proceso.
+
+4.8. CALIDAD DE DATOS — ANA ROMERO
+Descripción: completitud, validez, unicidad y consistencia. Se revisa cómo una regla de calidad necesita un responsable y una acción concreta cuando falla.
+Práctica: control de una tabla de pedidos. Se proporcionan filas ficticias con duplicados, fechas incorrectas y cantidades ausentes. El equipo propone y ejecuta comprobaciones, cuenta incidencias y documenta qué registros requieren revisión. Entrega: informe de calidad y reglas aplicadas.
+
+5. ASIGNATURAS DEL MIÉRCOLES
+
+5.1. BIGQUERY Y ANALÍTICA SQL — ELENA RUIZ
+Descripción: datasets, tablas, trabajos de consulta y análisis con GoogleSQL. Se practican agregaciones, tablas anidadas sencillas y lectura de metadatos; también se comenta cómo estimar el procesamiento y por qué la ubicación importa.
+Práctica: análisis de ventas en BigQuery. Los equipos cargan o utilizan una tabla ficticia, calculan ventas por día y categoría y revisan los resultados. Como ampliación, comparan consultas filtradas y documentan las columnas necesarias. Entrega: SQL y explicación de las cifras obtenidas.
+
+5.2. INGESTA DE DATOS — SERGIO VIDAL
+Descripción: recepción de ficheros, comprobación del formato y carga a un destino analítico. Se introducen metadatos, versiones, errores parciales y el concepto de staging.
+Práctica: carga controlada. El alumnado procesa un pequeño archivo de pedidos ficticios, conserva su nombre y registra las filas aceptadas y rechazadas. Debe mostrar qué sucede con un archivo vacío y cómo volver a ejecutar la carga sin confundir los resultados. Entrega: script o diseño documentado.
+
+5.3. ALMACENAMIENTO DE DATOS EN LA NUBE — MARTA SÁNCHEZ
+Descripción: comparación de archivos en almacenamiento de objetos, tablas analíticas y bases de datos operativas. Se explica dónde guardar originales, datos transformados y resultados, considerando acceso y ubicación.
+Práctica: seleccionar el almacenamiento. Para un caso de facturas ficticias, el equipo decide dónde conservar los PDF originales, dónde guardar los campos extraídos y cómo enlazar ambos mediante una URI. Entrega: esquema de componentes y justificación.
+
+5.4. SEGURIDAD EN GOOGLE CLOUD — ISABEL FERRER
+Descripción: identidades, cuentas de servicio, permisos y roles. Se distingue la identidad del usuario que ejecuta un programa de la identidad que utiliza una conexión para acceder a otros servicios.
+Práctica: mapa de accesos. Los alumnos describen qué identidades participan cuando un script sube archivos y BigQuery consulta un modelo remoto. Para cada recurso identifican las acciones necesarias y debaten cómo reducir permisos. Entrega: matriz identidad-recurso-acción.
+
+5.5. APRENDIZAJE AUTOMÁTICO — JAVIER TORRES
+Descripción: planteamiento de problemas supervisados, conjuntos de entrenamiento y evaluación, variables y métricas. Se explica la importancia de una comparación sencilla de referencia y la posibilidad de sobreajuste.
+Práctica: predicción de demanda. Con datos ficticios se entrena un modelo sencillo y se compara con una regla de referencia. Los alumnos explican cómo se separaron los datos y qué métrica eligieron. Entrega: resultados, comparación y limitaciones.
+
+5.6. PREPARACIÓN DE DATOS PARA MACHINE LEARNING — PABLO GARCÍA
+Descripción: tratamiento de valores ausentes, variables categóricas y separación de datos. Se estudia la fuga de información y por qué algunas transformaciones deben ajustarse únicamente con datos de entrenamiento.
+Práctica: preparar un conjunto de pedidos. El equipo identifica columnas no disponibles en el momento de la predicción, divide los datos y construye un proceso de preparación. Entrega: código y explicación de cómo se evita utilizar información futura.
+
+5.7. GOBIERNO DEL DATO — ANA ROMERO
+Descripción: catálogo, linaje, definiciones de negocio y responsables. Se revisa cómo documentar el origen de una tabla, las transformaciones que recibe y las personas que mantienen su significado.
+Práctica: ficha de catálogo. Cada estudiante documenta una tabla ficticia de ventas con descripción, origen, granularidad, responsable y reglas de calidad. Debe indicar cómo se calcula una métrica y quién resuelve dudas sobre su definición.
+
+5.8. ÉTICA Y PRIVACIDAD DE DATOS — ISABEL FERRER
+Descripción: finalidad de uso, minimización de datos, posibles sesgos y comunicación de límites. Se estudia cómo identificar qué información se comparte entre componentes y con proveedores externos.
+Práctica: análisis de un asistente documental. El equipo dibuja el recorrido de documentos y fragmentos, identifica dónde se procesan y propone utilizar datos ficticios para la demostración. Entrega: mapa de datos y decisiones justificadas. Es un ejercicio docente, no un dictamen legal.
+
+6. ASIGNATURAS DEL JUEVES
+
+6.1. INFRAESTRUCTURA COMO CÓDIGO CON TERRAFORM — MARTA SÁNCHEZ
+Descripción: recursos, proveedores, variables, módulos, outputs y estado. Se diferencia entre el archivo de configuración, el plan de cambios y la aplicación efectiva de esos cambios.
+Práctica: infraestructura de un RAG. Los alumnos revisan los módulos de servicios, almacenamiento y BigQuery, rellenan un archivo de variables propio y examinan un plan antes de crear recursos. A continuación relacionan los outputs con la configuración del script. Entrega: explicación de cada módulo y captura o registro del plan, sin secretos.
+
+6.2. CONTENEDORES CON DOCKER — DAVID LÓPEZ
+Descripción: imágenes, contenedores, dependencias y variables de entorno. Se explica la diferencia entre el sistema de archivos de la imagen y los datos que deben persistir fuera del contenedor.
+Práctica: empaquetar un programa de análisis. El alumnado escribe o revisa un Dockerfile para un programa sencillo, construye una imagen y comprueba su ejecución con datos ficticios. Identifica qué configuración debe suministrarse al iniciar el contenedor. Entrega: archivo de construcción y comandos usados.
+
+6.3. ORQUESTACIÓN CON KUBERNETES — DAVID LÓPEZ
+Descripción: conceptos de pod, despliegue y servicio; relación entre una aplicación y su configuración. La clase presenta cómo observar el estado de una carga sin exigir un entorno de producción.
+Práctica: lectura de un manifiesto. Los equipos revisan un manifiesto ficticio de una API de datos y explican qué imagen se ejecuta, cuántas réplicas se solicitan y cómo se expone el servicio. Como ampliación, lo prueban en un entorno disponible bajo supervisión.
+
+6.4. INTEGRACIÓN Y DESPLIEGUE CONTINUOS — ANDRÉS GIL
+Descripción: automatización de comprobaciones al modificar código, separación entre validar y desplegar, y uso de resultados de pruebas para decidir si una entrega está preparada.
+Práctica: diseñar una canalización. Para el script de análisis, el alumnado propone pasos de instalación, comprobación de formato y ejecución de una prueba representativa. Debe explicar cuándo se ejecutan y qué sucede si falla una comprobación. Entrega: esquema del flujo y criterios de éxito.
+
+6.5. PROCESAMIENTO DE DATOS EN TIEMPO REAL — SERGIO VIDAL
+Descripción: eventos, productores, consumidores y ventanas de tiempo. Se discuten retrasos, duplicados y la diferencia entre la hora del evento y la hora en que llega al sistema.
+Práctica: lecturas de sensores. Con un conjunto ficticio de eventos desordenados, cada equipo calcula recuentos por ventana temporal y explica cómo trataría eventos repetidos o tardíos. Entrega: tabla de resultados y decisiones documentadas.
+
+6.6. MENSAJERÍA CON APACHE KAFKA — SERGIO VIDAL
+Descripción: temas, particiones, productores y consumidores. Se analiza cómo una aplicación publica eventos y otra los consume, y qué implica conservar una posición de lectura.
+Práctica: diseño de un flujo de pedidos. Los alumnos definen un evento ficticio, proponen una clave para distribuirlo y dibujan dos consumidores con responsabilidades distintas. Describen cómo comprobarían que un consumidor puede procesar de nuevo un evento sin duplicar efectos.
+
+6.7. MONITORIZACIÓN Y OBSERVABILIDAD — ANDRÉS GIL
+Descripción: registros, métricas y señales para detectar fallos en un pipeline. Se estudia la relación entre una alerta, su significado y la acción que debe desencadenar.
+Práctica: cuadro de salud de una ingesta. El equipo elige métricas ficticias de archivos recibidos, fallos y tiempo de procesamiento. Define una condición de alerta y describe qué información necesita una persona para investigar la incidencia. Entrega: tabla de señales y respuestas.
+
+6.8. OPTIMIZACIÓN DE COSTES CLOUD — MARTA SÁNCHEZ
+Descripción: costes de almacenamiento, consultas y procesamiento; efecto de la frecuencia de ejecución y del volumen de datos. Se explica la diferencia entre una estimación, una alerta y un límite efectivo de gasto.
+Práctica: comparar dos diseños. Los equipos identifican los componentes que generarían coste en una ingesta documental y proponen formas de medir y reducir ejecuciones innecesarias. Entrega: lista de factores de coste y una propuesta de seguimiento; no se requiere calcular precios reales.
+
+7. ASIGNATURAS DEL VIERNES
+
+7.1. INTELIGENCIA ARTIFICIAL GENERATIVA — LUCÍA ORTEGA
+Descripción: modelos generativos de lenguaje, instrucciones, contexto y respuestas. Se analizan alucinaciones, sensibilidad a la formulación y la importancia de revisar las salidas frente a una fuente.
+Práctica: preguntas con y sin contexto. El alumnado plantea una pregunta sobre documentos ficticios, compara una respuesta sin fragmentos con otra que incluye evidencias y registra diferencias. Entrega: preguntas, contexto suministrado y evaluación razonada de las respuestas.
+
+7.2. EMBEDDINGS Y BÚSQUEDA VECTORIAL — LUCÍA ORTEGA
+Descripción: representación numérica de textos, similitud semántica y distancia coseno. Se explica por qué los vectores de documentos y preguntas deben proceder de un modelo compatible y por qué la cercanía no garantiza una respuesta correcta.
+Práctica: recuperar horarios. Los estudiantes generan o inspeccionan embeddings de fragmentos ficticios y consultan los más cercanos a una pregunta sobre clases. Comparan las fuentes recuperadas con los documentos originales y observan el efecto de modificar el número de resultados. Entrega: pregunta, fragmentos y análisis.
+
+7.3. SISTEMAS RAG — SERGIO VIDAL
+Descripción: recuperación aumentada por generación. Se separan ingesta, extracción de texto, fragmentación, embeddings, búsqueda y generación. Se introducen referencias a las fuentes y preguntas sin respuesta en el corpus.
+Práctica: asistente de horarios y menú. Se suben TXT ficticios a Cloud Storage, se generan fragmentos y embeddings en BigQuery y un script recupera los textos relevantes antes de llamar a OpenAI. Primero se usa el modo de solo búsqueda y después se revisa la respuesta generada. Entrega: diagrama, ejemplos de recuperación y comprobación de citas.
+
+7.4. EVALUACIÓN DE MODELOS DE LENGUAJE — JAVIER TORRES
+Descripción: elaboración de preguntas de prueba, respuestas esperadas y evidencias. Se distinguen errores de recuperación de errores de generación y se revisa el tratamiento de preguntas cuya respuesta no está en los documentos.
+Práctica: conjunto de evaluación del RAG. Cada equipo prepara preguntas sobre horarios, profesores y menú, indica qué archivos contienen la evidencia y añade preguntas sin respuesta. Compara los fragmentos recuperados y las respuestas con lo esperado. Entrega: tabla de casos, resultados y errores observados.
+
+7.5. DISEÑO DE ARQUITECTURAS DE DATOS — LAURA MARTÍNEZ
+Descripción: composición de fuentes, ingesta, almacenamiento, transformación y consumo en una arquitectura coherente. Se analizan las decisiones relativas a escalabilidad, permisos, costes, operación y trazabilidad.
+Práctica: propuesta para un buscador documental. El alumnado dibuja el flujo de PDF y TXT desde su origen hasta una respuesta con fuentes. Justifica qué guarda en cada componente, dónde se ejecuta cada operación y qué sucede si falla la generación de un embedding. Entrega: diagrama y lista de decisiones.
+
+7.6. VISUALIZACIÓN Y COMUNICACIÓN DE RESULTADOS — CLARA NAVARRO
+Descripción: selección de mensajes para una audiencia, construcción de una narrativa y presentación honesta de evidencias y limitaciones. Se insiste en diferenciar datos observados de interpretaciones.
+Práctica: presentar una evaluación. Los equipos resumen cuántas preguntas de un conjunto ficticio recuperaron la fuente esperada y muestran ejemplos de fallos. Deben explicar qué se midió, qué no se midió y por qué el resultado no garantiza que el sistema sea correcto en todos los casos.
+
+7.7. PROYECTO PRÁCTICO DE BIG DATA Y CLOUD — ANDRÉS GIL
+Descripción: integración de los conocimientos en un caso de datos documentado. Cada equipo parte de un problema, selecciona fuentes ficticias, propone una arquitectura y presenta una demostración o un diseño verificable.
+Práctica final: asistente de información del máster. El proyecto utiliza los horarios, perfiles y menú ficticios; puede incorporar el plan de estudios como documento adicional. Debe explicar el ciclo de ingesta, mostrar una pregunta y las fuentes recuperadas, y documentar permisos, costes potenciales y limitaciones. Entrega: repositorio o carpeta con instrucciones, arquitectura, ejemplos y resultados de pruebas.
+
+8. EVALUACIÓN Y EVIDENCIAS PROPUESTAS
+
+El profesorado revisará si las entregas responden al objetivo de cada práctica, si los resultados se pueden reproducir y si las decisiones se explican con claridad. En los ejercicios de programación se valorará que la entrada y la salida sean comprensibles. En los de arquitectura se revisarán el recorrido de los datos, los límites del sistema y la identificación de errores. En el RAG se examinarán tanto los fragmentos recuperados como la respuesta y sus citas.
+
+No se fijan en este documento porcentajes de evaluación ni requisitos oficiales de titulación. Las actividades son un ejemplo ficticio adaptable por el docente; algunas se pueden realizar como demostración guiada si el tiempo de la sesión es limitado.
+
+9. PREGUNTAS DE PRUEBA PARA BÚSQUEDA DOCUMENTAL
+
+- ¿Quién imparte BigQuery y qué se hace en su práctica?
+- ¿Qué explica Marta Sánchez sobre Terraform y qué entrega el alumnado?
+- ¿Qué prácticas trabajan la calidad y el gobierno del dato?
+- ¿Qué relación hay entre la clase de embeddings y la práctica de sistemas RAG?
+- ¿Qué debe incluir el proyecto final del viernes?
+- ¿Qué actividades comparan recuperación, respuestas y fuentes?
+- ¿Cuál es la política de becas del máster? El presente corpus no establece ninguna política de becas; una respuesta fundamentada debe reconocer la ausencia de esa información.
+
+FIN DEL PLAN DE ESTUDIOS FICTICIO

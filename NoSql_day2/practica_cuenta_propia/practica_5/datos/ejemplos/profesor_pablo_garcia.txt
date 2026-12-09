@@ -1,0 +1,20 @@
+PORTFOLIO FICTICIO — PABLO GARCÍA
+Profesor de Programación en Python, Python para análisis de datos y Preparación de datos para machine learning.
+
+Perfil profesional
+Pablo es desarrollador y analista de datos. Se especializa en transformar datos heterogéneos en conjuntos comprensibles para análisis y aprendizaje automático. Utiliza Python, pandas, SQL, cuadernos reproducibles, pruebas automatizadas y herramientas de control de versiones.
+
+Experiencia profesional ficticia
+Entre 2014 y 2017 trabajó en Río Digital, empresa ficticia de comercio electrónico. Creó scripts para integrar catálogos y ventas procedentes de varios sistemas, y preparó informes para los equipos comerciales. Aprendió a detectar datos ausentes, fechas inconsistentes y productos duplicados.
+
+De 2017 a 2021 fue ingeniero de datos en la consultora ficticia Bosque Analytics. Desarrolló bibliotecas internas para validar ficheros CSV y JSON, registrar errores y generar informes de calidad. También trabajó con científicos de datos para preparar variables y evitar que información del conjunto de evaluación se filtrara al entrenamiento.
+
+Desde 2021 colabora con Nexo Formación, organización ficticia donde diseña material práctico de programación y mentoriza proyectos. Su trabajo combina revisión de código, diseño de ejercicios y preparación de entornos reproducibles.
+
+En el máster
+El lunes enseña funciones, estructuras de datos y lectura de archivos. El martes introduce pandas y análisis exploratorio. El miércoles explica la preparación de variables para machine learning: valores ausentes, categorías y separación de datos. Sus prácticas parten de un conjunto ficticio de pedidos con errores intencionados.
+
+Proyecto y metodología
+Su portfolio incluye un proyecto ficticio de predicción de demanda. Primero se exploran los datos y se comprueba su calidad; después se construye un proceso de limpieza que puede repetirse sin intervención manual. Pablo pide que las decisiones queden documentadas y que los resultados puedan reproducirse desde cero. Prefiere funciones pequeñas, mensajes de error comprensibles y comprobaciones sobre casos representativos.
+
+Formación ficticia: ingeniería informática y análisis de datos. Este perfil, sus empresas y proyectos son inventados para la práctica.

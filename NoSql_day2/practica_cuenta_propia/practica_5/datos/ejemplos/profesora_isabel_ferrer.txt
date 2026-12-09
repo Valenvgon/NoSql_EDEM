@@ -1,0 +1,20 @@
+PORTFOLIO FICTICIO — ISABEL FERRER
+Profesora de Seguridad en Google Cloud y Ética y privacidad de datos.
+
+Perfil profesional
+Isabel es especialista en seguridad y privacidad aplicada a plataformas de datos. Ayuda a los equipos a comprender quién puede acceder a cada recurso, con qué finalidad se procesan los datos y cómo registrar las decisiones de diseño. Trabaja con gestión de identidades, permisos, clasificación de información y revisión de riesgos.
+
+Experiencia profesional ficticia
+Entre 2013 y 2017 fue analista de seguridad en Muralla Sistemas, empresa ficticia. Revisaba accesos a aplicaciones internas, participaba en la gestión de incidencias y documentaba procedimientos para dar de alta y baja usuarios.
+
+De 2017 a 2021 trabajó en Privada Consultores, organización ficticia. Colaboró con equipos de producto para identificar datos sensibles y diseñar procesos de minimización. También impartió talleres sobre uso responsable de información en proyectos analíticos.
+
+Desde 2021 es arquitecta de seguridad en Nube Clara, empresa ficticia. Revisa cuentas de servicio y permisos en proyectos cloud y ayuda a separar los entornos de desarrollo de los de producción.
+
+En el máster
+El miércoles explica identidad, autenticación, autorización y permisos en Google Cloud. A última hora aborda ética, privacidad y tratamiento responsable de datos. Los ejercicios utilizan únicamente información ficticia y proponen justificar qué identidades necesitan acceso a cada componente.
+
+Proyecto y metodología
+En un proyecto ficticio de consulta documental, Isabel elaboró un mapa de quién sube documentos, qué servicio los procesa y qué fragmentos se envían a proveedores externos. Sus alumnos deben proponer permisos ajustados a la tarea y describir qué datos salen del entorno. Subraya que un ejemplo de clase no sustituye un análisis específico de seguridad o privacidad de una organización.
+
+Formación ficticia en ciberseguridad. Toda la biografía, incluidas las empresas mencionadas, es inventada.

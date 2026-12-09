@@ -1,0 +1,8 @@
+google-auth>=2,<3
+requests>=2,<3
+python-dotenv>=1,<2
+numpy>=1.26,<3
+plotly>=5.24,<7
+nbformat>=5.9,<6
+ipykernel>=6,<8
+jupyterlab>=4,<5

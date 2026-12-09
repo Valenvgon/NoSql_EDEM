@@ -1,0 +1,7 @@
+Identity and Access Management, o IAM, permite administrar quién puede hacer qué en recursos de Google Cloud. Una identidad puede ser una persona, un grupo o una cuenta de servicio. Los roles agrupan permisos; un rol asignado a una identidad sobre un recurso determina qué operaciones puede realizar.
+
+El principio de mínimo privilegio consiste en dar únicamente los permisos necesarios para una tarea y durante el tiempo adecuado. Por ejemplo, una aplicación que solo necesita leer documentos no debería recibir permisos para borrar todas las bases de datos del proyecto. Los permisos se deben revisar al cambiar la función de la aplicación.
+
+Una cuenta de servicio identifica a una aplicación o servicio cuando accede a otros recursos. En esta práctica, la conexión de BigQuery tiene una cuenta de servicio que necesita permisos para invocar el modelo de Vertex AI. El usuario que ejecuta las consultas también necesita permisos de BigQuery en el proyecto.
+
+Para el desarrollo local se pueden utilizar Application Default Credentials mediante el inicio de sesión de gcloud. Es preferible evitar distribuir claves JSON permanentes. Las credenciales y los archivos de configuración privados no deben incluirse en un repositorio compartido ni en las capturas entregadas por el alumnado.

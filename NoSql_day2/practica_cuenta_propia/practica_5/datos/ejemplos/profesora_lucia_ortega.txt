@@ -1,0 +1,20 @@
+PORTFOLIO FICTICIO — LUCÍA ORTEGA
+Profesora de Inteligencia artificial generativa y Embeddings y búsqueda vectorial.
+
+Perfil profesional
+Lucía es ingeniera de inteligencia artificial aplicada al lenguaje. Estudia cómo representar textos mediante vectores y cómo utilizar modelos generativos con información recuperada de documentos. Su trabajo combina programación, experimentación y comunicación de límites de los sistemas.
+
+Experiencia profesional ficticia
+Entre 2015 y 2018 fue desarrolladora en Lengua Digital, empresa ficticia de procesamiento de texto. Preparó corpus, implementó búsquedas por palabras y colaboró en la evaluación de clasificadores.
+
+De 2018 a 2022 trabajó en Vector Abierto, laboratorio ficticio. Experimentó con embeddings para localizar documentos similares y comparó los resultados con búsquedas léxicas. Documentó ejemplos donde una consulta ambigua producía resultados semánticamente cercanos pero poco útiles.
+
+Desde 2022 es ingeniera de IA en Taller IA, organización ficticia donde también trabaja Javier Torres. Lucía desarrolla prototipos de recuperación y generación; Javier diseña conjuntos de evaluación y revisa las métricas. Juntos analizan si las respuestas se apoyan en evidencia recuperada.
+
+En el máster
+El viernes de 09:00 a 11:00 imparte inteligencia artificial generativa. De 11:00 a 12:00 enseña embeddings y búsqueda vectorial. Propone representar preguntas y fragmentos con un mismo modelo, comparar distancias y revisar los resultados antes de generar una respuesta.
+
+Proyecto y metodología
+Su proyecto ficticio de referencia es un buscador de guías docentes. Los alumnos prueban preguntas literales, reformulaciones y cuestiones que no aparecen en los documentos. Lucía les pide observar que un vector no es una respuesta legible y que la cercanía no garantiza una cita correcta. En sus ejercicios se registra qué fragmentos se recuperaron y qué evidencia necesita cada afirmación.
+
+Formación ficticia en informática y procesamiento del lenguaje. Los datos personales, las empresas y los proyectos aquí descritos son inventados.

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Laboratorio práctico de NoSQL con Google Cloud.">
+    <title>EDEM NoSQL Lab</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">EDEM Master's Degree in Big Data &amp; Cloud</p>
+          <h1>EDEM NoSQL Lab</h1>
+          <p class="subtitle">Google Cloud Storage + Cloud Run + Firestore</p>
+        </div>
+        <div id="api-status" class="api-status checking" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Comprobando API…</span>
+        </div>
+      </header>
+
+      <section class="card" aria-labelledby="publish-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Escritura</p>
+            <h2 id="publish-title">Publica un mensaje</h2>
+          </div>
+          <p class="help-text">Los datos se guardan como un documento en Firestore.</p>
+        </div>
+        <form id="message-form" novalidate>
+          <div class="form-grid">
+            <label>
+              Nombre del estudiante
+              <input id="student-name" name="student_name" type="text" maxlength="80" required autocomplete="name" placeholder="Tu nombre">
+            </label>
+            <label>
+              Categoría
+              <select id="category" name="category" required>
+                <option value="Cloud">Cloud</option>
+                <option value="Data Engineering">Data Engineering</option>
+                <option value="AI">AI</option>
+                <option value="Other">Other</option>
+              </select>
+            </label>
+            <label class="full-width">
+              Mensaje
+              <textarea id="message" name="message" rows="4" maxlength="300" required placeholder="¿Qué has aprendido hoy?"></textarea>
+              <span id="message-count" class="char-count">0/300</span>
+            </label>
+            <label>
+              Valoración (1–5)
+              <input id="rating" name="rating" type="number" min="1" max="5" step="1" value="5" required>
+            </label>
+          </div>
+          <div class="form-actions">
+            <button id="publish-button" class="button primary" type="submit">Publicar mensaje</button>
+          </div>
+        </form>
+        <div id="form-feedback" class="feedback" role="alert" aria-live="polite"></div>
+      </section>
+
+      <section class="messages-section" aria-labelledby="messages-title">
+        <div class="section-heading controls">
+          <div>
+            <p class="eyebrow">Lectura</p>
+            <h2 id="messages-title">Mensajes del aula</h2>
+          </div>
+          <div class="toolbar">
+            <label class="filter-label" for="category-filter">Filtrar categoría</label>
+            <select id="category-filter">
+              <option value="">Todas</option>
+              <option value="Cloud">Cloud</option>
+              <option value="Data Engineering">Data Engineering</option>
+              <option value="AI">AI</option>
+              <option value="Other">Other</option>
+            </select>
+            <button id="refresh-button" class="button secondary" type="button">Actualizar</button>
+          </div>
+        </div>
+        <div id="messages-feedback" class="feedback" role="alert" aria-live="polite"></div>
+        <div id="messages-list" class="messages-list" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <dialog id="edit-dialog" aria-labelledby="edit-title">
+      <form id="edit-form" novalidate>
+        <div class="dialog-heading">
+          <div>
+            <p class="eyebrow">Actualización</p>
+            <h2 id="edit-title">Editar mensaje</h2>
+          </div>
+          <button id="close-dialog" class="icon-button" type="button" aria-label="Cerrar">×</button>
+        </div>
+        <div class="form-grid">
+          <label>
+            Nombre del estudiante
+            <input id="edit-student-name" name="student_name" type="text" maxlength="80" required>
+          </label>
+          <label>
+            Categoría
+            <select id="edit-category" name="category" required>
+              <option value="Cloud">Cloud</option>
+              <option value="Data Engineering">Data Engineering</option>
+              <option value="AI">AI</option>
+              <option value="Other">Other</option>
+            </select>
+          </label>
+          <label class="full-width">
+            Mensaje
+            <textarea id="edit-message" name="message" rows="4" maxlength="300" required></textarea>
+          </label>
+          <label>
+            Valoración (1–5)
+            <input id="edit-rating" name="rating" type="number" min="1" max="5" step="1" required>
+          </label>
+        </div>
+        <div id="edit-feedback" class="feedback" role="alert" aria-live="polite"></div>
+        <div class="form-actions">
+          <button id="cancel-edit" class="button secondary" type="button">Cancelar</button>
+          <button id="save-edit" class="button primary" type="submit">Guardar cambios</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

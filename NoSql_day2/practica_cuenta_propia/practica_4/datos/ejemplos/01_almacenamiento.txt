@@ -1,0 +1,7 @@
+Cloud Storage permite guardar archivos como objetos dentro de contenedores llamados buckets. Puede almacenar fotografías, vídeos, copias de seguridad y documentos. Cada objeto tiene un nombre y puede acompañarse de metadatos. Un equipo de comercio electrónico podría guardar aquí las imágenes originales de su catálogo de productos.
+
+Para compartir un archivo, la aplicación puede entregar una URL firmada que concede acceso durante un tiempo limitado. Antes de publicar contenido hay que revisar quién tiene permiso para leerlo. Una URL firmada no reemplaza la necesidad de proteger la cuenta que la genera y de elegir una caducidad adecuada.
+
+La ubicación del bucket influye en la cercanía a los usuarios y a otros servicios. La clase de almacenamiento se elige según la frecuencia de acceso. Por ejemplo, una empresa podría conservar fotografías que consulta a diario en una clase para acceso frecuente y estudiar otras opciones para archivos consultados solo de vez en cuando.
+
+Las políticas de ciclo de vida permiten automatizar acciones sobre los objetos según condiciones configuradas, como su antigüedad. Versionar objetos puede ayudar a recuperar versiones anteriores, aunque conservar versiones adicionales también consume almacenamiento. Conviene revisar estas decisiones junto con los requisitos de recuperación y coste.

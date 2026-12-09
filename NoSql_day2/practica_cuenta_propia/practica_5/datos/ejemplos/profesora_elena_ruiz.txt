@@ -1,0 +1,20 @@
+PORTFOLIO FICTICIO — ELENA RUIZ
+Profesora de Bases de datos SQL, Modelado de datos, Bases de datos NoSQL y BigQuery y analítica SQL.
+
+Perfil profesional
+Elena es especialista en bases de datos y modelado analítico. Diseña estructuras que permiten combinar información de negocio, conservar su significado y responder preguntas mediante SQL. Trabaja con modelos relacionales, esquemas dimensionales, bases de datos documentales y almacenes de datos en la nube.
+
+Experiencia profesional ficticia
+De 2013 a 2017 fue desarrolladora de bases de datos en Marea Comercio, empresa ficticia de distribución. Diseñó tablas de clientes, pedidos y productos; creó consultas para el equipo de operaciones y revisó claves y restricciones para evitar registros inconsistentes.
+
+Entre 2017 y 2021 trabajó como modeladora de datos en Prisma BI, consultora ficticia. Participó en la creación de modelos de hechos y dimensiones para analizar ventas. Documentó el significado de cada métrica y trabajó con analistas para que las cifras fueran comparables entre informes.
+
+Desde 2021 es arquitecta de analítica en Atlas Nube, empresa ficticia. Allí desarrolla consultas en BigQuery, revisa las particiones de las tablas y ayuda a los equipos a estimar el volumen de datos procesados. También compara cuándo conviene utilizar una base relacional y cuándo un documento NoSQL resulta más natural.
+
+En el máster
+El lunes introduce consultas SQL y combinaciones entre tablas. El martes enseña modelado y documentos NoSQL. El miércoles dedica dos horas consecutivas a BigQuery y analítica SQL. Entre sus ejercicios figuran crear tablas, cargar pedidos ficticios y comparar resultados de consultas agregadas.
+
+Proyecto y metodología
+En un caso ficticio de movilidad, Elena diseñó un modelo para estudiar trayectos por estación y franja horaria. Sus alumnos deben identificar el nivel de detalle, definir métricas y justificar el modelo antes de escribir consultas. Revisa que los resultados sean correctos y que el equipo pueda explicar cómo afectan los duplicados y los valores nulos.
+
+Formación ficticia en ingeniería de datos. Todos los datos biográficos y las empresas de este documento son inventados.

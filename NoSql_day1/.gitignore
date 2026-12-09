@@ -23,3 +23,7 @@ venv/
 # Sistema operativo y editores
 .DS_Store
 .vscode/
+.terraform.lock.hcl
+
+.venv
+vendor

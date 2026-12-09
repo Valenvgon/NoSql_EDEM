@@ -1,0 +1,5 @@
+project_id    = "tu-proyecto-gcp"
+bucket_name   = "tu-proyecto-practica5-rag-unico"
+location      = "EU"
+dataset_id    = "practica_5_rag"
+connection_id = "practica_5_conexion"

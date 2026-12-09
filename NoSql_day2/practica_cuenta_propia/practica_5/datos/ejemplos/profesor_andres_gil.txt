@@ -1,0 +1,20 @@
+PORTFOLIO FICTICIO — ANDRÉS GIL
+Profesor de Gestión de proyectos de datos, Integración y despliegue continuos, Monitorización y observabilidad y Proyecto práctico de Big Data y Cloud.
+
+Perfil profesional
+Andrés es responsable técnico de proyectos de datos. Coordina equipos multidisciplinares y ayuda a transformar necesidades de negocio en entregas verificables. Combina prácticas de gestión, revisión de código, integración continua y seguimiento de servicios.
+
+Experiencia profesional ficticia
+Entre 2012 y 2016 fue desarrollador en Campo Digital, empresa ficticia de software. Participó en aplicaciones internas, creó pruebas de integración y aprendió a coordinar cambios entre equipos de desarrollo y operaciones.
+
+De 2016 a 2021 trabajó como responsable de entrega en Ágora Datos, consultora ficticia. Dirigió proyectos de reporting y plataformas analíticas; definió hitos pequeños, sesiones de revisión y criterios de aceptación con los usuarios.
+
+Desde 2021 es líder de plataforma en Lumen Tecnología, empresa ficticia. Supervisa pipelines de integración, seguimiento de incidencias y cuadros de monitorización. Colabora con los equipos para priorizar tareas según su impacto y mantener documentación útil.
+
+En el máster
+El lunes enseña a definir alcance, riesgos y entregables. El jueves presenta integración continua y observabilidad. El viernes acompaña las dos últimas horas del proyecto práctico: cada equipo expone la arquitectura, muestra una ejecución y explica sus decisiones.
+
+Proyecto y metodología
+Su caso ficticio es un portal analítico de inventario. Los estudiantes reciben una necesidad inicial, identifican fuentes, proponen un plan y registran los criterios para considerar cada parte terminada. Andrés pide incluir un ejemplo de fallo, cómo se detectaría y quién actuaría. La evaluación combina trabajo técnico, claridad de las evidencias y colaboración.
+
+Formación ficticia en ingeniería de software y gestión de proyectos. El historial y las organizaciones descritas son inventados.

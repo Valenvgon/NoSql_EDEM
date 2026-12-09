@@ -1,0 +1,20 @@
+PORTFOLIO FICTICIO — SERGIO VIDAL
+Profesor de Ingeniería de datos, Ingesta de datos, Procesamiento en tiempo real, Apache Kafka y Sistemas RAG.
+
+Perfil profesional
+Sergio es ingeniero de datos especializado en pipelines. Diseña recorridos que trasladan información desde su origen hasta sistemas de análisis y búsqueda, con atención a los errores, las versiones y la trazabilidad. Trabaja con Python, SQL, mensajería y servicios cloud.
+
+Experiencia profesional ficticia
+Entre 2015 y 2018 fue desarrollador de integración en Mar Abierto, empresa ficticia de logística. Construyó procesos para recibir ficheros de proveedores, validar formatos y registrar qué datos se habían cargado.
+
+De 2018 a 2022 trabajó en Flujo Real, empresa ficticia dedicada a plataformas de eventos. Participó en el diseño de productores y consumidores con Kafka y estudió cómo procesar eventos duplicados o recibidos fuera de orden.
+
+Desde 2022 es ingeniero principal en Índice Nube, organización ficticia que desarrolla buscadores documentales. Su equipo prepara documentos, genera representaciones vectoriales y comprueba que las respuestas incluyan referencias recuperables.
+
+En el máster
+El martes enseña ingeniería de datos; el miércoles, ingesta; el jueves, procesamiento en tiempo real y Kafka; el viernes, sistemas RAG. Explica qué parte del flujo se ejecuta una vez por documento y qué parte se repite por cada pregunta. En la práctica RAG utiliza documentos ficticios, almacenamiento de objetos y búsqueda semántica.
+
+Proyecto y metodología
+Su proyecto ficticio de referencia es un asistente para consultar manuales de equipos. Cada documento conserva una versión y se divide en fragmentos con metadatos. Los alumnos deben inspeccionar primero qué fragmentos recupera el buscador y después comparar la respuesta con las fuentes. Sergio valora las comprobaciones ante archivos vacíos, errores parciales y actualizaciones.
+
+Formación ficticia en ingeniería informática y plataformas de datos. Todas las empresas y experiencias son inventadas.

@@ -1,0 +1,29 @@
+Máster en Big Data y Cloud — Menú semanal ficticio
+
+El descanso para comer es de 14:00 a 15:00, de lunes a viernes.
+Cada día se puede elegir un primer plato, un segundo plato y un postre.
+
+Lunes
+Primeros: ensalada mediterránea o crema de calabacín.
+Segundos: pollo al horno con patatas o lasaña de verduras.
+Postres: fruta de temporada o yogur natural.
+
+Martes
+Primeros: lentejas con verduras o ensalada de pasta.
+Segundos: merluza al horno con arroz o tortilla de patatas con ensalada.
+Postres: fruta de temporada o arroz con leche.
+
+Miércoles
+Primeros: gazpacho o arroz con verduras.
+Segundos: albóndigas con salsa de tomate o berenjena rellena de verduras.
+Postres: fruta de temporada o yogur natural.
+
+Jueves
+Primeros: crema de zanahoria o ensalada de garbanzos.
+Segundos: salmón a la plancha con verduras o pasta con salsa de tomate y albahaca.
+Postres: fruta de temporada o flan.
+
+Viernes
+Primeros: paella de verduras o ensalada mixta.
+Segundos: pollo al limón con arroz o hamburguesa de garbanzos con patatas.
+Postres: fruta de temporada o tarta de manzana.

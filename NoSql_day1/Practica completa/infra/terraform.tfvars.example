@@ -1,0 +1,19 @@
+# Copia este fichero como terraform.tfvars y sustituye los valores de ejemplo.
+# Los nombres de los buckets son globales: añade un sufijo único por estudiante.
+
+project_id = "TU_PROJECT_ID"
+
+# Cloud Run y el bucket privado del código deben compartir región.
+region             = "europe-west1"
+firestore_location = "europe-west1"
+
+# Puedes mantener EU para el bucket web o usar una región compatible.
+website_bucket_location = "EU"
+website_bucket          = "edem-nosql-web-TU_ALIAS-UNICO"
+source_bucket           = "edem-nosql-source-TU_ALIAS-UNICO"
+
+# Son los orígenes de navegador, no URLs completas ni mecanismos de seguridad.
+cors_origins = [
+  "https://storage.googleapis.com",
+  "http://localhost:8080",
+]

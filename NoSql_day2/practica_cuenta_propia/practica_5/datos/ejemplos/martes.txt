@@ -1,0 +1,12 @@
+Máster en Big Data y Cloud — Horario del martes
+
+09:00-10:00 — Procesamiento distribuido con Apache Spark — Profesora: Laura Martínez
+10:00-11:00 — Procesamiento distribuido con Apache Spark — Profesora: Laura Martínez
+11:00-12:00 — Python para análisis de datos — Profesor: Pablo García
+12:00-13:00 — Modelado de datos — Profesora: Elena Ruiz
+13:00-14:00 — Redes para entornos cloud — Profesor: David López
+14:00-15:00 — Descanso para comer
+15:00-16:00 — Google Cloud Storage — Profesora: Marta Sánchez
+16:00-17:00 — Bases de datos NoSQL — Profesora: Elena Ruiz
+17:00-18:00 — Ingeniería de datos — Profesor: Sergio Vidal
+18:00-19:00 — Calidad de datos — Profesora: Ana Romero

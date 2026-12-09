@@ -1,0 +1,20 @@
+PORTFOLIO FICTICIO — DAVID LÓPEZ
+Profesor de Arquitectura de computadores, Redes para entornos cloud, Contenedores con Docker y Orquestación con Kubernetes.
+
+Perfil profesional
+David es ingeniero de plataformas. Explica cómo se relacionan los recursos de cómputo, la red y los contenedores con las aplicaciones de datos. Trabaja con Linux, redes, Docker, Kubernetes y herramientas de observabilidad.
+
+Experiencia profesional ficticia
+Entre 2013 y 2017 fue técnico de sistemas en Nodo Central, empresa ficticia de servicios digitales. Administraba servidores Linux, investigaba incidencias de red y automatizaba tareas repetitivas con scripts. Documentó procedimientos para diagnosticar fallos de conectividad.
+
+De 2017 a 2021 trabajó como ingeniero de plataformas en Cubo Software, compañía ficticia. Preparó imágenes de contenedor para aplicaciones internas y colaboró con los desarrolladores para mejorar el arranque y el registro de errores. Posteriormente participó en la operación de un clúster de Kubernetes.
+
+Desde 2021 forma parte de Ruta Cloud, consultora ficticia especializada en modernización. Diseña entornos de prueba para servicios de datos y ayuda a los equipos a distinguir los problemas de aplicación de los problemas de infraestructura.
+
+En el máster
+El lunes enseña procesador, memoria, almacenamiento y su relación con el rendimiento. El martes introduce redes cloud. El jueves dirige una práctica de Docker y otra de Kubernetes: el alumnado empaqueta una aplicación sencilla, configura sus variables de entorno y observa cómo se ejecuta.
+
+Proyecto y metodología
+Su proyecto ficticio de referencia es una API que consulta datos de sensores. El equipo construye una imagen, ejecuta la aplicación localmente y revisa sus registros antes de estudiar su despliegue. David insiste en explicar qué datos se conservan cuando un contenedor termina y cómo comprobar si un fallo se debe a la red o al servicio.
+
+Formación ficticia en ingeniería de sistemas. Las empresas, los proyectos y la biografía son inventados para el laboratorio.

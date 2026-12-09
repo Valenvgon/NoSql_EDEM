@@ -1,0 +1,20 @@
+PORTFOLIO FICTICIO — JAVIER TORRES
+Profesor de Estadística para datos, Aprendizaje automático y Evaluación de modelos de lenguaje.
+
+Perfil profesional
+Javier es científico de datos centrado en evaluación. Le interesa enseñar a formular hipótesis, seleccionar métricas adecuadas y reconocer cuándo un modelo no dispone de evidencia suficiente para responder. Utiliza Python, bibliotecas estadísticas y herramientas de experimentación reproducible.
+
+Experiencia profesional ficticia
+Entre 2012 y 2016 trabajó en Brújula Investigación, organización ficticia de estudios de mercado. Analizaba encuestas, preparaba intervalos de confianza y explicaba a los clientes la diferencia entre asociación y causalidad.
+
+De 2016 a 2021 fue científico de datos en Ladera Predictiva, empresa ficticia. Desarrolló modelos para estimar la demanda de productos. Coordinó la separación temporal de datos de entrenamiento y evaluación, y comparó predicciones con reglas sencillas para evitar celebrar mejoras que no fueran útiles.
+
+Desde 2021 investiga sistemas de evaluación en Taller IA, laboratorio ficticio. Diseña conjuntos de preguntas con respuestas conocidas, mide errores y estudia la estabilidad de sistemas de lenguaje ante preguntas reformuladas. También trabaja con equipos de ingeniería para documentar limitaciones.
+
+En el máster
+El lunes enseña distribución, media, mediana y variabilidad. El miércoles introduce aprendizaje supervisado y evaluación. El viernes dirige una práctica de evaluación de modelos de lenguaje: los equipos comparan respuestas con fuentes y registran casos sin evidencia suficiente.
+
+Proyecto y metodología
+Su proyecto ficticio de referencia es un asistente para consultar manuales. Javier propone un conjunto de preguntas contestables y otras sin respuesta; para cada una registra los documentos esperados y revisa recuperación, precisión de la respuesta y citas. Considera que una respuesta que reconoce la falta de información puede ser mejor que una respuesta convincente pero inventada.
+
+Formación ficticia en estadística y aprendizaje automático. Personas, empresas y proyectos se describen con fines docentes.

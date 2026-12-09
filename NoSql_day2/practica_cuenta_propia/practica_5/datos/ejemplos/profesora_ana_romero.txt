@@ -1,0 +1,20 @@
+PORTFOLIO FICTICIO — ANA ROMERO
+Profesora de Calidad de datos y Gobierno del dato.
+
+Perfil profesional
+Ana trabaja en calidad y gobierno de datos. Su objetivo es que los equipos conozcan el origen, significado y nivel de confianza de la información que utilizan. Se interesa por las reglas de validación, los catálogos y la asignación de responsabilidades sobre los datos.
+
+Experiencia profesional ficticia
+Entre 2014 y 2018 fue analista de calidad en Albor Servicios, organización ficticia. Revisaba registros de clientes, investigaba duplicados y acordaba con los equipos de negocio qué valores se consideraban válidos.
+
+De 2018 a 2022 trabajó en Mosaico Datos, consultora ficticia. Participó en la creación de un catálogo con descripciones de tablas, responsables y reglas de calidad. Coordinó talleres para resolver diferencias en la definición de indicadores entre departamentos.
+
+Desde 2022 lidera iniciativas de gobierno en Sendero Analítico, empresa ficticia. Ayuda a inventariar fuentes, documentar transformaciones y priorizar problemas de calidad según el impacto que producen en las decisiones.
+
+En el máster
+El martes explica cómo detectar valores ausentes, formatos incorrectos y duplicados. El miércoles enseña gobierno del dato: responsables, definiciones, catálogo y linaje. Sus prácticas utilizan pedidos ficticios con errores deliberados y piden documentar quién debe resolver cada incidencia.
+
+Proyecto y metodología
+En su caso ficticio de análisis de ventas, Ana encontró dos definiciones distintas de cliente activo. El equipo documentó ambas, acordó cuándo utilizar cada una y creó controles para identificar cambios inesperados. En clase solicita una ficha por dato: origen, descripción, responsable, regla y procedimiento si falla. Insiste en que la calidad no se reduce a eliminar filas que parecen incorrectas.
+
+Formación ficticia en análisis de información. Los nombres, empresas y experiencias de este documento son inventados.

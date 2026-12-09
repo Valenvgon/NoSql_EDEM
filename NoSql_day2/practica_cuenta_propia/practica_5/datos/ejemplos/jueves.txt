@@ -1,0 +1,12 @@
+Máster en Big Data y Cloud — Horario del jueves
+
+09:00-10:00 — Infraestructura como código con Terraform — Profesora: Marta Sánchez
+10:00-11:00 — Infraestructura como código con Terraform — Profesora: Marta Sánchez
+11:00-12:00 — Contenedores con Docker — Profesor: David López
+12:00-13:00 — Orquestación con Kubernetes — Profesor: David López
+13:00-14:00 — Integración y despliegue continuos — Profesor: Andrés Gil
+14:00-15:00 — Descanso para comer
+15:00-16:00 — Procesamiento de datos en tiempo real — Profesor: Sergio Vidal
+16:00-17:00 — Mensajería con Apache Kafka — Profesor: Sergio Vidal
+17:00-18:00 — Monitorización y observabilidad — Profesor: Andrés Gil
+18:00-19:00 — Optimización de costes cloud — Profesora: Marta Sánchez

@@ -1,0 +1,12 @@
+Máster en Big Data y Cloud — Horario del viernes
+
+09:00-10:00 — Inteligencia artificial generativa — Profesora: Lucía Ortega
+10:00-11:00 — Inteligencia artificial generativa — Profesora: Lucía Ortega
+11:00-12:00 — Embeddings y búsqueda vectorial — Profesora: Lucía Ortega
+12:00-13:00 — Sistemas RAG — Profesor: Sergio Vidal
+13:00-14:00 — Evaluación de modelos de lenguaje — Profesor: Javier Torres
+14:00-15:00 — Descanso para comer
+15:00-16:00 — Diseño de arquitecturas de datos — Profesora: Laura Martínez
+16:00-17:00 — Visualización y comunicación de resultados — Profesora: Clara Navarro
+17:00-18:00 — Proyecto práctico de Big Data y Cloud — Profesor: Andrés Gil
+18:00-19:00 — Proyecto práctico de Big Data y Cloud — Profesor: Andrés Gil
